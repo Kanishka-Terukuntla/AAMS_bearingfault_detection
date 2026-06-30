@@ -17,8 +17,8 @@ def get_requirements(file_path)-> List[str]:
 setup(
     name='BearingFaultDetection',
     version='0.0.1',
-    authors='Sai akshay , Sai Shreyansh , Kanishka',
-    author_email='saiakshay924@gmail.com , saishreyansh2210@gmail.com , tkanishka700@gmail.com',
+    authors='Kanishka',
+    author_email='tkanishka700@gmail.com',
     packages=find_packages(),
     install_requires=get_requirements('requirements.txt')
 )
