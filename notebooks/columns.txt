@@ -1,0 +1,125 @@
+  1. bearingLocationId
+  2. date
+  3. analytics_type
+  4. timestamp
+  5. epoch_time
+  6. packet_number
+  7. axis
+  8. status
+  9. rpm
+ 10. sampling_rate
+ 11. num_samples
+ 12. mean
+ 13. std
+ 14. variance
+ 15. rms
+ 16. peak
+ 17. peak_to_peak
+ 18. skewness
+ 19. kurtosis
+ 20. crest_factor
+ 21. shape_factor
+ 22. impulse_factor
+ 23. clearance_factor
+ 24. energy
+ 25. entropy
+ 26. dominant_frequency
+ 27. max_fft
+ 28. spectral_energy
+ 29. spectral_centroid
+ 30. spectral_spread
+ 31. spectral_entropy
+ 32. spectral_flatness
+ 33. rolloff_85
+ 34. rolloff_95
+ 35. band_0_500
+ 36. band_500_1000
+ 37. band_1000_2000
+ 38. band_2000_4000
+ 39. band_4000_end
+ 40. num_fft_peaks
+ 41. peak1_frequency
+ 42. peak1_amplitude
+ 43. peak1_prominence
+ 44. peak2_frequency
+ 45. peak2_amplitude
+ 46. peak2_prominence
+ 47. peak3_frequency
+ 48. peak3_amplitude
+ 49. peak3_prominence
+ 50. peak4_frequency
+ 51. peak4_amplitude
+ 52. peak4_prominence
+ 53. peak5_frequency
+ 54. peak5_amplitude
+ 55. peak5_prominence
+ 56. mean_peak_height
+ 57. std_peak_height
+ 58. mean_peak_prominence
+ 59. std_peak_prominence
+ 60. peak_spacing_mean
+ 61. peak_spacing_std
+ 62. bearingMeasuringType
+ 63. source
+ 64. machineRpm
+ 65. statusName
+ 66. orientation
+ 67. axes
+ 68. fMax
+ 69. nol
+ 70. manufacturerName
+ 71. bearingNumber
+ 72. type
+ 73. innerRacePass
+ 74. outerRacePass
+ 75. rollElementPass
+ 76. cageRotation
+ 77. BPFI
+ 78. BPFO
+ 79. BSF
+ 80. FTF
+ 81. BPFI_nearest_peak_distance
+ 82. BPFO_nearest_peak_distance
+ 83. BSF_nearest_peak_distance
+ 84. FTF_nearest_peak_distance
+ 85. BPFI_peak_found
+ 86. BPFO_peak_found
+ 87. BSF_peak_found
+ 88. FTF_peak_found
+ 89. BPFI_frequency_error_percent
+ 90. BPFO_frequency_error_percent
+ 91. BSF_frequency_error_percent
+ 92. FTF_frequency_error_percent
+ 93. BPFI_2X
+ 94. BPFI_3X
+ 95. BPFO_2X
+ 96. BPFO_3X
+ 97. BSF_2X
+ 98. BSF_3X
+ 99. FTF_2X
+100. FTF_3X
+101. band_0_500_ratio
+102. band_500_1000_ratio
+103. band_1000_2000_ratio
+104. band_2000_4000_ratio
+105. band_4000_end_ratio
+106. peak_density
+107. signal_duration
+108. rpm_difference
+109. BPFI_dominant_ratio
+110. BPFO_dominant_ratio
+111. BSF_dominant_ratio
+112. FTF_dominant_ratio
+113. rpm_valid
+114. BPFI_label
+115. BPFO_label
+116. BSF_label
+117. FTF_label
+118. BPFI_peak_amplitude
+119. BPFI_peak_prominence
+120. BPFO_peak_amplitude
+121. BPFO_peak_prominence
+122. BSF_peak_amplitude
+123. BSF_peak_prominence
+124. FTF_peak_amplitude
+125. FTF_peak_prominence

@@ -1,0 +1,18 @@
+python-dotenv
+requests
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+pyyaml
+dill
+mlflow
+dagshub
+matplotlib
+seaborn
+jupyter
+notebook
+ipykernel
+
+-e .
