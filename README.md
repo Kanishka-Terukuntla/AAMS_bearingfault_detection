@@ -375,6 +375,4 @@ Save Trained Models
 
 **Kanishka**
 
-Computer Science & Artificial Intelligence
-
 Bearing Fault Detection using Vibration Analysis
