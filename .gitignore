@@ -260,5 +260,6 @@ Thumbs.db
 .vscode/launch.json
 .vscode/tasks.json
 notebooks/models
+notebooks/trained.csv
 
 BearingFaultDetection/
