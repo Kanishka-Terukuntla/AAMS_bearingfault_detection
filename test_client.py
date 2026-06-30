@@ -27,7 +27,7 @@ from fault_detection.cloud import AAMSAuth, AAMSClient
 
 logger = get_logger("test_client")
 
-BASE_URL = os.getenv("AAMS_BASE_URL", "https://apiv3.aams.io")
+BASE_URL = os.getenv("AAMS_BASE_URL")
 EMAIL    = os.getenv("AAMS_EMAIL", "")
 PASSWORD = os.getenv("AAMS_PASSWORD", "")
 
