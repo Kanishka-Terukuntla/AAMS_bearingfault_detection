@@ -261,5 +261,5 @@ Thumbs.db
 .vscode/tasks.json
 notebooks/models
 notebooks/trained.csv
-
+.token_cache
 BearingFaultDetection/
